@@ -1,2 +1,31 @@
-#The Passing Summer
-Takahashi styled stories
+      #Dolobran
+      in Victoria Avenue
+      (26°10'43.0"S 28°02'15.0"E); 
+
+      #The Magistrate's Court
+      Johannesburg Central District
+      (26°12'26.7"S 28°02'07.7"E); 
+
+      #The Rand Club
+      in Loveday Street
+      (26°12'20.9"S 28°02'28.4"E); 
+
+      #Markhams
+      on the corner of Pritchard and Eloff street
+      (26°12'09.8"S 28°02'36.8"E);
+
+      #Holy Family College
+      in Oxford Road
+      (26°10'05.9"S 28°02'44.8"E);
+
+      #Three Castles Building
+      in Marshall Street
+      (26°12'22.9"S 28°03'08.8"E); 
+
+      #The Market Theatre
+      on the corner of Margaret Mcingana St and Lilian Ngoyi Street
+      (26°12'07.0"S 28°01'56.9"E).
+
+      #Photos CC by SA on Commons
+      Code On Github  
+      https://github.com/trikita/slide-html
