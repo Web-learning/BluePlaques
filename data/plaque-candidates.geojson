@@ -3,6 +3,15 @@
   "type": "FeatureCollection",
   "name": "NG Kerk Langlaagte",
   "description": "Historical churches in Johannesburg, South Africa.",
+  "map_settings": {
+    "center": [
+      27.989248,
+      -26.20727
+    ],
+    "zoom": 16,
+    "minZoom": 5,
+    "maxZoom": 20
+  },
   "features": [
     {
       "type": "Feature",
