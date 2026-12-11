@@ -1,0 +1,28 @@
+
+{
+  "type": "FeatureCollection",
+  "name": "NG Kerk Langlaagte",
+  "description": "Historical churches in Johannesburg, South Africa.",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ng-kerk-langlaagte",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.989248,
+          -26.20727
+        ]
+      },
+      "properties": {
+        "name": "NG Kerk Langlaagte",
+        "title": "NG Kerk Langlaagte",
+        "description": "This was the oldest NG Kerk in Johannesburg.",
+        "city": "Johannesburg",
+        "province": "Gauteng",
+        "country": "South Africa",
+        "category": "Historical Church"
+      }
+    }
+  ]
+}
