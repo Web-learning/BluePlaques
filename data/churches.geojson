@@ -1,0 +1,17 @@
+
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [27.989248, -26.20727]
+      },
+      "properties": {
+        "title": "NG Kerk Langlaagte",
+        "description": "This was the oldest NG Kerk in Johannesburg."
+      }
+    }
+  ]
+}
